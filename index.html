@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dictamen Jurisprudencial TSJ 2026 - Dra. María Alejandra Lovera Valero</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 380px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 340px;
+            }
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #0f172a;
+            border-radius: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #d97706;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col">
+
+    <!-- HEADER / BARRA SUPERIOR -->
+    <header class="bg-slate-900 text-white border-b border-slate-800 sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-col md:flex-row justify-between items-center gap-3">
+            <div class="flex items-center space-x-3">
+                <span class="text-2xl">⚖️</span>
+                <div>
+                    <h1 class="text-lg font-bold tracking-tight text-amber-400">Jurisprudencia TSJ 2026 | Visor & Dashboard Directo</h1>
+                    <p class="text-xs text-slate-300">Dictamen & Análisis Forense de la Sala de Casación Social</p>
+                </div>
+            </div>
+            
+            <div class="flex flex-wrap items-center gap-2 text-xs">
+                <div class="bg-slate-800/90 border border-slate-700 px-3 py-1 rounded-lg flex items-center gap-2">
+                    <span class="text-amber-400 font-semibold">Autora:</span>
+                    <span class="text-white font-medium">María Alejandra Lovera Valero</span>
+                    <span class="text-slate-400">| @malv443</span>
+                </div>
+                <button onclick="scrollToSection('interactive-links-section')" class="bg-amber-600 hover:bg-amber-500 text-white px-3 py-1.5 rounded-lg text-xs font-semibold shadow transition-all flex items-center gap-1.5">
+                    <span>🔗</span> Enlaces Oficiales TSJ
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+
+        <!-- TARJETA DE PRESENTACIÓN DE LA AUTORA E INTRODUCCIÓN -->
+        <section class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+            <div class="bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 p-6 text-white border-b border-amber-500/30">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+                    <div class="space-y-1">
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-500/20 text-amber-300 border border-amber-500/30">
+                            ⚖️ Dictamen Profesional de Jurisprudencia
+                        </span>
+                        <h2 class="text-xl md:text-2xl font-bold text-white tracking-tight">
+                            Análisis Forense & Compliance Laboral TSJ 2026
+                        </h2>
+                        <p class="text-xs md:text-sm text-slate-300">
+                            Sala de Casación Social | Lote Completo de Sentencias de Julio y Agosto de 2026
+                        </p>
+                    </div>
+
+                    <!-- Insignia de Credenciales de la Autora -->
+                    <div class="bg-slate-950/80 border border-amber-500/40 rounded-xl p-3.5 backdrop-blur-sm min-w-[280px]">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 rounded-full bg-amber-500/20 border border-amber-400 flex items-center justify-center text-amber-300 font-bold text-lg">
+                                ML
+                            </div>
+                            <div>
+                                <p class="text-xs text-amber-400 font-bold uppercase tracking-wider">Elaborado por:</p>
+                                <h3 class="text-sm font-bold text-white">María Alejandra Lovera Valero</h3>
+                                <p class="text-2xs text-slate-300">Abogada Corporativa | Laboral</p>
+                                <p class="text-2xs text-slate-400">Valencia - Carabobo - Venezuela • <span class="text-amber-300">@malv443</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="p-6">
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                    Bienvenido a la plataforma interactiva de inteligencia jurídica desarrollada por la <strong class="text-slate-900">Dra. María Alejandra Lovera Valero</strong>. Este visor ofrece acceso directo a las 18 sentencias íntegras publicadas por la Sala de Casación Social del Tribunal Supremo de Justicia (lote de julio y agosto de 2026), vinculadas directamente con sus enlaces oficiales del portal del TSJ para su consulta inmediata y análisis de compliance laboral.
+                </p>
+
+                <!-- Tarjetas de Métricas Directas -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-4">
+                    <div class="bg-slate-50 border border-slate-200 rounded-lg p-4 flex items-center justify-between">
+                        <div>
+                            <p class="text-xs font-semibold text-slate-500 uppercase">Total Fallos Analizados</p>
+                            <p class="text-2xl font-bold text-slate-900">18 Sentencias</p>
+                        </div>
+                        <span class="text-3xl">⚖️</span>
+                    </div>
+                    <div class="bg-amber-50 border border-amber-200 rounded-lg p-4 flex items-center justify-between">
+                        <div>
+                            <p class="text-xs font-semibold text-amber-700 uppercase">Hito Cautelar</p>
+                            <p class="text-lg font-bold text-amber-900">Sent. 327 y 328</p>
+                            <p class="text-xs text-amber-800">Empresa en Marcha</p>
+                        </div>
+                        <span class="text-3xl">🏭</span>
+                    </div>
+                    <div class="bg-emerald-50 border border-emerald-200 rounded-lg p-4 flex items-center justify-between">
+                        <div>
+                            <p class="text-xs font-semibold text-emerald-700 uppercase">Hito Salarial</p>
+                            <p class="text-lg font-bold text-emerald-900">Sentencia 341</p>
+                            <p class="text-xs text-emerald-800">Comisiones en Tarjetas</p>
+                        </div>
+                        <span class="text-3xl">💳</span>
+                    </div>
+                    <div class="bg-blue-50 border border-blue-200 rounded-lg p-4 flex items-center justify-between">
+                        <div>
+                            <p class="text-xs font-semibold text-blue-700 uppercase">Protección de Cuentas</p>
+                            <p class="text-lg font-bold text-blue-900">Sentencia 344</p>
+                            <p class="text-xs text-blue-800">Inembargabilidad Nómina</p>
+                        </div>
+                        <span class="text-3xl">🛡️</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MÓDULO INTERACTIVO DE ENLACES Y VISOR DE TEXTO DE CADA SENTENCIA -->
+        <section id="interactive-links-section" class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 space-y-6">
+            <div class="border-b border-slate-200 pb-4 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+                <div>
+                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-800 mb-1">
+                        🔗 Módulo Interactivo de Acceso Directo al TSJ
+                    </span>
+                    <h3 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+                        <span>📄</span> Enlaces Oficiales Corregidos & Visor Directo por Sentencia
+                    </h3>
+                    <p class="text-xs md:text-sm text-slate-600">
+                        Haga clic en cualquiera de las 18 sentencias para desplegar su ficha de análisis y acceder con un solo clic al documento íntegro en la web del TSJ.
+                    </p>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span class="text-xs text-slate-500 font-medium">Lote SCS 2026:</span>
+                    <span class="bg-slate-900 text-amber-400 text-xs font-bold px-3 py-1 rounded-full">18 Enlaces Verificados</span>
+                </div>
+            </div>
+
+            <!-- MÓDULO GRID DE ENLACES DE SENTENCIAS -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-2.5" id="sentence-links-grid">
+                <!-- Se genera dinámicamente en JS -->
+            </div>
+
+            <!-- VISOR DINÁMICO DEL TEXTO Y DETALLE DE LA SENTENCIA SELECCIONADA -->
+            <div id="sentence-reader-box" class="bg-slate-900 text-slate-100 rounded-xl p-6 border border-slate-800 space-y-4">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center border-b border-slate-800 pb-3 gap-2">
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span id="reader-sent-badge" class="bg-amber-500 text-slate-950 font-bold text-xs px-2.5 py-0.5 rounded">Sentencia N° 327</span>
+                            <span id="reader-exp" class="text-xs font-mono text-slate-400">Exp. 2026-006 (ID: 357047)</span>
+                        </div>
+                        <h4 id="reader-title" class="text-base md:text-lg font-bold text-white mt-1">Medida Cautelar Innombrada y Veeduría Judicial</h4>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button id="reader-modal-btn" onclick="openModal('327')" class="bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-bold px-3 py-2 rounded-lg transition-all flex items-center gap-1">
+                            <span>🔍</span> Ver Ficha Completa
+                        </button>
+                        <a id="reader-official-link" href="#" target="_blank" rel="noopener noreferrer" class="bg-amber-600 hover:bg-amber-500 text-white text-xs font-bold px-3.5 py-2 rounded-lg transition-all shadow flex items-center gap-1.5">
+                            <span>🌐</span> Abrir Sentencia en TSJ ↗
+                        </a>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <div class="lg:col-span-2 space-y-3 text-xs md:text-sm text-slate-300 leading-relaxed font-serif">
+                        <div class="bg-slate-950/80 p-4 rounded-lg border border-slate-800">
+                            <p class="text-xs uppercase font-sans font-bold text-amber-400 mb-1">📌 Descriptor & Mapeo Jurídico:</p>
+                            <p id="reader-descriptor" class="text-slate-200"></p>
+                        </div>
+                        <div class="bg-slate-950/80 p-4 rounded-lg border border-slate-800">
+                            <p class="text-xs uppercase font-sans font-bold text-amber-400 mb-1">📜 Extracto Sustantivo del Criterio / Fallo:</p>
+                            <p id="reader-resumen" class="text-slate-200"></p>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-950 p-4 rounded-lg border border-slate-800 space-y-3 text-xs">
+                        <p class="font-bold text-amber-400 uppercase tracking-wider text-2xs border-b border-slate-800 pb-1">⚖️ Dictamen & Implicación Práctica (Dra. Lovera)</p>
+                        <ul id="reader-implicaciones" class="list-disc pl-4 space-y-1.5 text-slate-300"></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN DE ANALÍTICA Y GRÁFICOS -->
+        <section class="space-y-4">
+            <div>
+                <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                    <span>📊</span> Analítica Estratégica & Distribución del Lote (Julio - Agosto 2026)
+                </h3>
+                <p class="text-sm text-slate-600">
+                    Sistematización gráfica elaborada por la Dra. María Alejandra Lovera Valero para ponderar el nivel de impacto procesal y el riesgo de compliance patronal.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex flex-col">
+                    <h4 class="text-sm font-bold text-slate-800 mb-3 text-center">Distribución por Materia / Instituto Jurídico</h4>
+                    <div class="chart-container">
+                        <canvas id="materiaChart"></canvas>
+                    </div>
+                    <p class="text-xs text-slate-500 mt-3 text-center">Clasificación temática de las 18 sentencias de la Sala de Casación Social.</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex flex-col">
+                    <h4 class="text-sm font-bold text-slate-800 mb-3 text-center">Nivel de Impacto Forense & Riesgo Patronal</h4>
+                    <div class="chart-container">
+                        <canvas id="impactoChart"></canvas>
+                    </div>
+                    <p class="text-xs text-slate-500 mt-3 text-center">Evaluación del impacto operacional, financiero y probatorio para la gestión legal.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TABLA BUSCADORA DE SENTENCIAS -->
+        <section class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 space-y-4">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 border-b border-slate-200 pb-4">
+                <div>
+                    <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                        <span>🔎</span> Matriz Exploratoria de Sentencias TSJ 2026
+                    </h3>
+                    <p class="text-sm text-slate-600">
+                        Consulte el detalle procesal, ratio decidendi e implicaciones forenses de cada fallo con enlace directo a la web oficial del TSJ.
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2 w-full md:w-auto">
+                    <input type="text" id="searchInput" onkeyup="filterTable()" placeholder="Buscar expediente, tema o criterio..." class="bg-slate-50 border border-slate-300 text-slate-800 text-xs rounded-lg px-3 py-2 w-full sm:w-64 focus:outline-none focus:ring-2 focus:ring-amber-500">
+                    <select id="materiaFilter" onchange="filterTable()" class="bg-slate-50 border border-slate-300 text-slate-800 text-xs rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-amber-500">
+                        <option value="TODAS">Todas las materias</option>
+                        <option value="Cautelar">Medidas Cautelares / Ejecución</option>
+                        <option value="Salario">Salario y Beneficios</option>
+                        <option value="Probatorio">Pruebas y Despido</option>
+                        <option value="Procesal">Procedimiento y Lapsos</option>
+                        <option value="LOPCYMAT">LOPCYMAT / Infortunios</option>
+                        <option value="Tercerización">Tercerización / Solidaridad</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left text-xs text-slate-700 border-collapse">
+                    <thead class="bg-slate-100 text-slate-900 font-bold uppercase tracking-wider border-b border-slate-200">
+                        <tr>
+                            <th class="py-3 px-3">Sent. N°</th>
+                            <th class="py-3 px-3">Expediente</th>
+                            <th class="py-3 px-3">Materia / Tema</th>
+                            <th class="py-3 px-3">Instituto Jurídico</th>
+                            <th class="py-3 px-3">Fallo / Criterio Esencial</th>
+                            <th class="py-3 px-3 text-center">Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="sentencesTableBody" class="divide-y divide-slate-200">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODAL DESPLEGABLE DE DETALLE JURISPRUDENCIAL -->
+        <div id="detailModal" class="hidden fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+            <div class="bg-white rounded-xl shadow-2xl border border-slate-200 max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 space-y-4">
+                <div class="flex justify-between items-start border-b border-slate-200 pb-3">
+                    <div>
+                        <span id="modalSentenciaNum" class="text-xs font-bold text-amber-600 uppercase tracking-wider">Sentencia N° ---</span>
+                        <h3 id="modalTitle" class="text-base font-bold text-slate-900">Detalle del Fallo</h3>
+                    </div>
+                    <button onclick="closeModal()" class="text-slate-400 hover:text-slate-700 text-lg font-bold px-2 py-1">✕</button>
+                </div>
+
+                <div class="space-y-3 text-xs leading-relaxed text-slate-700">
+                    <div>
+                        <p class="font-bold text-slate-900">Descriptor / Tema:</p>
+                        <p id="modalDescriptor" class="bg-slate-50 p-2 rounded border border-slate-200 text-slate-800"></p>
+                    </div>
+                    <div>
+                        <p class="font-bold text-slate-900">Resumen del Caso:</p>
+                        <p id="modalResumen" class="text-slate-600"></p>
+                    </div>
+                    <div>
+                        <p class="font-bold text-slate-900">Aspectos y Fundamentos Esenciales:</p>
+                        <ul id="modalFundamentos" class="list-disc pl-4 space-y-1 text-slate-600"></ul>
+                    </div>
+                    <div class="bg-amber-50 p-3 rounded-lg border border-amber-200">
+                        <p class="font-bold text-amber-900 mb-1">⚖️ Implicación Forense y Práctica Laboral (Dictamen Dra. Lovera):</p>
+                        <ul id="modalImplicaciones" class="list-disc pl-4 space-y-1 text-amber-950"></ul>
+                    </div>
+                </div>
+
+                <div class="pt-3 border-t border-slate-200 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs">
+                    <a id="modalOfficialLink" href="#" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-amber-600 hover:bg-amber-500 text-white font-bold py-2 px-4 rounded-lg flex items-center justify-center gap-1.5 transition-all shadow">
+                        <span>🌐</span> Abrir Sentencia Íntegra en TSJ ↗
+                    </a>
+                    <button onclick="closeModal()" class="w-full sm:w-auto bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold px-4 py-2 rounded-lg">Cerrar</button>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FOOTER CON DATOS OFICIALES DE LA AUTORA -->
+    <footer class="bg-slate-900 text-slate-400 border-t border-slate-800 py-8 text-center text-xs mt-8">
+        <div class="max-w-7xl mx-auto px-4 space-y-3">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4 border-b border-slate-800 pb-4">
+                <div class="text-left">
+                    <p class="font-bold text-amber-400 text-sm">Dictamen Jurisprudencial TSJ 2026 - Sala de Casación Social</p>
+                    <p class="text-slate-300">Análisis Forense, Compliance Corporativo & Enlaces Oficiales</p>
+                </div>
+                
+                <div class="text-right border-l-0 md:border-l border-slate-800 pl-0 md:pl-4">
+                    <p class="font-bold text-white">Dra. María Alejandra Lovera Valero</p>
+                    <p class="text-slate-300">Abogada Corporativa | Laboral</p>
+                    <p class="text-slate-400">Valencia - Carabobo - Venezuela • Twitter/X: <span class="text-amber-300">@malv443</span></p>
+                </div>
+            </div>
+            
+            <p class="text-2xs text-slate-500">
+                © 2026 Dra. María Alejandra Lovera Valero. Todos los derechos reservados. Diseñado para la consulta técnica y el ejercicio profesional de la abogacía corporativa.
+            </p>
+        </div>
+    </footer>
+
+    <!-- LÓGICA JAVASCRIPT CON ENLACES OFICIALES VERIFICADOS -->
+    <script>
+        var sentencesData = [
+            {
+                num: "327",
+                exp: "2026-006 (ID: 357047)",
+                materia: "Cautelar",
+                materiaLabel: "Medidas Cautelares / Activos Estratégicos",
+                instituto: "Medida Cautelar Innombrada y Veeduría Judicial",
+                criterio: "Devolución material de activos embargados a petrolera (Halliburton) nombrándola depositaria judicial bajo la doctrina de 'empresa en marcha'.",
+                descriptor: "Medidas Cautelares Innombradas en Fase de Ejecución / Protección de Activos Estratégicos / Continuidad Operacional.",
+                resumen: "La Sala de Casación Social otorga medida cautelar innombrada disponiendo la entrega material inmediata de bienes embargados a Servicios Halliburton de Venezuela, autorizando su uso y administración para reactivar operaciones, nombrando un Veedor Judicial a expensas de la empresa.",
+                fundamentos: [
+                    "Amplía la doctrina cautelar ponderando el interés público superior de la reactivación productiva y sector energético.",
+                    "Fundamentado en la tutela judicial efectiva (Art. 26 CRBV) y facultades de los artículos 585 y 588 del CPC.",
+                    "Nombramiento de Veedor Judicial para supervisar inventario sin resolver el fondo de los juicios laborales originarios."
+                ],
+                implicaciones: [
+                    "Para la empresa: Precedente fundamental para solicitar sustitución de embargos ejecutorios por la figura de depositaria judicial con veeduría.",
+                    "Para trabajadores: Reorientar la ejecución desde la paralización hacia la fiscalización de los informes del Veedor Judicial y solicitud de fianzas sobre flujo de caja."
+                ],
+                impacto: "Muy Alto",
+                url: "https://historico.tsj.gob.ve/decisiones/scs/julio/357047-327-27726-2026-2026-006.HTML"
+            },
+            {
+                num: "328",
+                exp: "2026-006 (ID: 357048)",
+                materia: "Cautelar",
+                materiaLabel: "Derecho Procesal / Aclaratoria",
+                instituto: "Aclaratoria y Corrección de Error Material (Art. 252 CPC)",
+                criterio: "Corrige de oficio errores materiales de la Sentencia N° 327, declarando que la N° 328 forma parte integrante e inescindible del fallo originario.",
+                descriptor: "Aclaratoria y Corrección de Sentencia / Unidad Procesal del Mandato Judicial.",
+                resumen: "Se subsanan vicios materiales de copia y transcripción de la Sentencia N° 327. Ratifica que la sentencia de corrección forma una sola unidad procesal inescindible con la principal.",
+                fundamentos: [
+                    "Aplicación restrictiva del Art. 252 del Código de Procedimiento Civil sin alterar la sustancia de lo resuelto.",
+                    "Garantiza certeza jurídica a los tribunales de ejecución del Estado Zulia al librar comisiones.",
+                    "Sin condenatoria en costas dada la naturaleza instrumental."
+                ],
+                implicaciones: [
+                    "Toda diligencia o actuación judicial debe citar y acoplar de forma conjunta las Sentencias N° 327 y 328."
+                ],
+                impacto: "Medio",
+                url: "https://historico.tsj.gob.ve/decisiones/scs/julio/357048-328-29726-2026-2026-006.HTML"
+            },
+            {
+                num: "329",
+                exp: "2023-084 (ID: 357058)",
+                materia: "Procesal",
+                materiaLabel: "Casación Laboral",
+                instituto: "Control de Legalidad / Autosuficiencia Recursiva",
+                criterio: "Inadmisibilidad por falta de fundamentación de orden público; proscribe la simple disconformidad probatoria.",
+                descriptor: "Recurso Extraordinario de Control de la Legalidad / Carga Recursiva.",
+                resumen: "Reitera los rigurosos estándares para la admisión del control de la legalidad (art. 178 LOPT), rechazando peticiones que busquen reevaluar pruebas sin demostrar violación de orden público.",
+                fundamentos: [
+                    "Exige demostrar la afectación directa del orden público laboral o doctrina de la Sala.",
+                    "Disconformidad con la valoración de pruebas de la alzada acarrea el perecimiento del recurso."
+                ],
+                implicaciones: [
+                    "Blindar recursos especificando la tipología del Art. 178 LOPT sin invocar reexamen de hechos."
+                ],
+                impacto: "Medio",
+                url: "https://historico.tsj.gob.ve/decisiones/scs/agosto/357058-329-6826-2026-23-084.HTML"
+            },
+            {
+                num: "330",
+                exp: "2025-142 (ID: 357060)",
+                materia: "Salario",
+                materiaLabel: "Contratación Colectiva",
+                instituto: "Interpretación Restrictiva de Cláusula Convencional",
+                criterio: "Los beneficios convencionales extralegales se interpretan restrictivamente sin extensión analógica indebida.",
+                descriptor: "Hermenéutica de Convenciones Colectivas / Autonomía de la Voluntad.",
+                resumen: "La Sala determina que las cláusulas colectivas que superan los mínimos de la LOTTT no pueden extenderse por analogía a otros conceptos no pactados.",
+                fundamentos: [
+                    "Prevalece el tenor literal y la intención real de las partes contractuales.",
+                    "Prohibición de duplicar beneficios extralegales con conceptos de igual naturaleza."
+                ],
+                implicaciones: [
+                    "Auditar redacción de contratos colectivos para delimitar expresamente el impacto en la base de cálculo salarial."
+                ],
+                impacto: "Alto",
+                url: "https://historico.tsj.gob.ve/decisiones/scs/agosto/357060-330-6826-2026-25-142.HTML"
+            },
+            {
+                num: "331",
+                exp: "2025-181 (ID: 357061)",
+                materia: "Probatorio",
+                materiaLabel: "Régimen Probatorio",
+                instituto: "Despido Justificado y Valor de Actas Internas",
+                criterio: "Actas disciplinarias unilaterales del patrono carecen de valor pleno si no son ratificadas en juicio con control del trabajador.",
+                descriptor: "Carga de la Prueba en Despido / Debido Proceso Disciplinario.",
+                resumen: "Se exige que las investigaciones internas de faltas (art. 79 LOTTT) cuenten con notificación y descargos del trabajador o ratificación testimonial en juicio.",
+                fundamentos: [
+                    "Invalidez de actas unilaterales no ratificadas.",
+                    "Inversión de la carga probatoria al admitirse el despido (art. 72 LOPT)."
+                ],
+                implicaciones: [
+                    "Compliance de RRHH: Notificar formalmente la falta al trabajador y garantizar el debido proceso antes del despido."
+                ],
+                impacto: "Alto",
+                url: "https://historico.tsj.gob.ve/decisiones/scs/agosto/357061-331-6826-2026-25-181.HTML"
+            },
+            {
+                num: "332",
+                exp: "2025-541 (ID: 357062)",
+                materia: "Procesal",
+                materiaLabel: "Régimen Monetario",
+                instituto: "Indexación Judicial y Prohibición de Anatocismo",
+                criterio: "Aplica tasas del BCV e indexación desde la citación; proscribe expresamente la capitalización de intereses.",
+                descriptor: "Corrección Monetaria e Intereses Moratorios / Experticia Complementaria.",
+                resumen: "Sistematiza el cálculo de corrección monetaria e intereses sobre acreencias laborales, ordenando ceñirse taxativamente a la doctrina fijada.",
+                fundamentos: [
+                    "Indexación corre desde la notificación de la demanda hasta el pago efectivo.",
+                    "Prohibición de anatocismo (cobro de intereses sobre intereses)."
+                ],
+                implicaciones: [
+                    "Estructurar simulaciones exactas para finiquitos y cuestionar experticias que inflen montos indebidamente."
+                ],
+                impacto: "Medio",
+                url: "https://historico.tsj.gob.ve/decisiones/scs/agosto/357062-332-6826-2026-25-541.HTML"
+            },
+            {
+                num: "333",
+                exp: "2025-596 (ID: 357063)",
+                materia: "Procesal",
+                materiaLabel: "Estabilidad Laboral",
+                instituto: "Control Judicial de Providencias de Reenganche",
+                criterio: "El juez laboral debe verificar la validez sustantiva de la providencia y la caducidad del lapso de 30 días (Art. 425 LOTTT).",
+                descriptor: "Procedimiento de Inamovilidad / Límites del Control Jurisdiccional.",
+                resumen: "Establece el alcance del examen judicial sobre actos de las Inspectorías del Trabajo, reafirmando la caducidad preclusiva de 30 días para solicitar reenganche.",
+                fundamentos: [
+                    "Verificación de vicios de nulidad absoluta en la providencia administrativa.",
+                    "Exigibilidad de salarios caídos supeditada al efectivo reenganche o desacato patronal."
+                ],
+                implicaciones: [
+                    "Oponer caducidad de la acción en sede administrativa y defensas de nulidad en sede judicial."
+                ],
+                impacto: "Medio",
+                url: "https://historico.tsj.gob.ve/decisiones/scs/agosto/357063-333-6826-2026-25-596.HTML"
+            },
+            {
+                num: "334",
+                exp: "2025-687 (ID: 357065)",
+                materia: "LOPCYMAT",
+                materiaLabel: "Infortunios Laborales",
+                instituto: "Daño Moral, Lucro Cesante y Baremo INPSASEL",
+                criterio: "Certificación de INPSASEL genera presunción iuris tantum de causalidad; graduación de daño moral según escala de Laffont.",
+                descriptor: "Responsabilidad Objetiva / Accidentes de Trabajo / Cuantificación de Daño.",
+                resumen: "Sistematiza la cuantificación de indemnizaciones por enfermedades y accidentes de trabajo (Arts. 129 y 130 LOPCYMAT).",
+                fundamentos: [
+                    "Inversión de la carga probatoria ante certificación de enfermedad ocupacional.",
+                    "Diferenciación estricta entre lucro cesante y daño moral."
+                ],
+                implicaciones: [
+                    "Comités de Seguridad deben mantener actas y entrega de EPP al día para reducir exposición indemnizatoria."
+                ],
+                impacto: "Alto",
+                url: "https://historico.tsj.gob.ve/decisiones/scs/agosto/357065-334-6826-2026-25-687.HTML"
+            },
+            {
+                num: "335",
+                exp: "2025-719 (ID: 357059)",
+                materia: "Procesal",
+                materiaLabel: "Derecho Procesal Laboral",
+                instituto: "Preclusión de Lapsos y Notificaciones Electrónicas",
+                criterio: "Preclusión estricta de lapsos recursivos (5 días apelación, 20 casación); validez de boletas telemáticas.",
+                descriptor: "Días de Despacho / Caducidad de Recursos.",
+                resumen: "Reafirma que la falta de presentación oportuna de escritos de formalización produce la firmeza e inexpugnabilidad del fallo.",
+                fundamentos: [
+                    "Los lapsos se agotan el último momento del día de despacho sin prórrogas automáticas.",
+                    "Exige constancia válida de recepción en boletas digitales."
+                ],
+                implicaciones: [
+                    "Extrema vigilancia en el cómputo de días de despacho efectivo."
+                ],
+                impacto: "Medio",
+                url: "https://historico.tsj.gob.ve/decisiones/scs/agosto/357059-335-6826-2026-25-719.HTML"
+            },
+            {
+                num: "336",
+                exp: "2026-048 (ID: 357064)",
+                materia: "Tercerización",
+                materiaLabel: "Solidaridad / Grupos Económicos",
+                instituto: "Levantamiento del Velo Corporativo (Art. 48 LOTTT)",
+                criterio: "Unidad de dirección y confusión patrimonial configuran tercerización fraudulenta con responsabilidad solidaria e ilimitada.",
+                descriptor: "Tercerización Prohibida / Grupos de Empresas.",
+                resumen: "La Sala condena solidariamente a la contratante y contratista al evidenciar subordinación funcional y prestación de servicios inherentes y conexos.",
+                fundamentos: [
+                    "Primacía de la realidad (Art. 89.1 CRBV) sobre estructuras de intermediación ficticias.",
+                    "Solidaridad pasiva de todas las empresas del grupo económico."
+                ],
+                implicaciones: [
+                    "Auditoría urgente de contratos de servicios (outsourcing) para evitar que encuadren en el Art. 48 LOTTT."
+                ],
+                impacto: "Muy Alto",
+                url: "https://historico.tsj.gob.ve/decisiones/scs/agosto/357064-336-6826-2026-26-048.HTML"
+            },
+            {
+                num: "337",
+                exp: "2026-101 (ID: 357066)",
+                materia: "Procesal",
+                materiaLabel: "Prescripción de Acciones",
+                instituto: "Interrupción de Prescripción Laboral (Art. 61 LOTTT)",
+                criterio: "Reclamo administrativo ante Inspectoría o reconocimiento expreso/tácito patronal interrumpe lapso de prescripción decenal.",
+                descriptor: "Prescripción Decenal / Actos Interruptivos.",
+                resumen: "Fija los actos idóneos para interrumpir la prescripción de 10 años en prestaciones sociales y reclamos por accidentes laborales.",
+                fundamentos: [
+                    "Presentación de solicitud de oferta real o queja ante la Inspectoría interrumpe la prescripción.",
+                    "El cómputo en infortunios arranca desde la certificación de incapacidad de INPSASEL."
+                ],
+                implicaciones: [
+                    "Oponer excepción de prescripción extintiva ante inactividad del trabajador por más de 10 años."
+                ],
+                impacto: "Medio",
+                url: "https://historico.tsj.gob.ve/decisiones/scs/agosto/357066-337-6826-2026-26-101.HTML"
+            },
+            {
+                num: "338",
+                exp: "2018-389 (ID: 357067)",
+                materia: "Procesal",
+                materiaLabel: "Transacción Laboral",
+                instituto: "Validez y Cosa Juzgada de Acuerdos (Art. 19 LOTTT)",
+                criterio: "Transacción homologada por juez o Inspectoría produce cosa juzgada material inatacable salvo juicio de invalidación.",
+                descriptor: "Efecto Liberatorio / Homologación Judicial.",
+                resumen: "Confirma la inexpugnabilidad de los acuerdos transaccionales celebrados en sede judicial con desglose de conceptos.",
+                fundamentos: [
+                    "Prohibición de renuncia encubierta: requiere relación detallada de hechos y montos.",
+                    "Cosa juzgada extinguen la pretensión de reclamos posteriores."
+                ],
+                implicaciones: [
+                    "Garantizar que todo finiquito o acuerdo sea homologado formalmente en tribunal o inspectoría."
+                ],
+                impacto: "Alto",
+                url: "https://historico.tsj.gob.ve/decisiones/scs/agosto/357067-338-6826-2026-18-389.HTML"
+            },
+            {
+                num: "339",
+                exp: "2025-266 (ID: 357069)",
+                materia: "Probatorio",
+                materiaLabel: "Contrato de Trabajo",
+                instituto: "Test de Laboralidad y Simulaciones (Art. 53 LOTTT)",
+                criterio: "Facturación por honorarios profesionales no desvirtúa la presunción de laboralidad ante horario, directrices y subordinación.",
+                descriptor: "Presunción de Laboralidad / Simulación de Contratos.",
+                resumen: "Aplicación del test de laboralidad para declarar la existencia de relación de trabajo en contratos de consultoría simulados.",
+                fundamentos: [
+                    "Sujeción a órdenes, herramientas patronales y ajenidad en los frutos derivan en contrato de trabajo.",
+                    "Irrelevancia de emisión de facturas mercantiles o firmas de contratos de honorarios."
+                ],
+                implicaciones: [
+                    "Regularizar esquemas de honorarios con directivos y asesores continuos para evitar pasivos laborales retroactivos."
+                ],
+                impacto: "Muy Alto",
+                url: "https://historico.tsj.gob.ve/decisiones/scs/agosto/357069-339-6826-2026-25-266.HTML"
+            },
+            {
+                num: "340",
+                exp: "2025-327 (ID: 357070)",
+                materia: "Probatorio",
+                materiaLabel: "Jornada Extraordinaria",
+                instituto: "Carga de la Prueba en Horas Extras y Controles",
+                criterio: "Horas extras deben probarse por el trabajador; la no exhibición de libros obligatorios invierte la presunción a su favor.",
+                descriptor: "Jornada de Trabajo / Registros Biométricos.",
+                resumen: "Establece las reglas probatorias para reclamos de sobretiempo y días feriados trabajados.",
+                fundamentos: [
+                    "Las horas suplementarias no se presumen y exigen prueba fehaciente.",
+                    "Omisión de exhibición de libros de asistencia genera confesión ficta (Art. 82 LOPT)."
+                ],
+                implicaciones: [
+                    "Mantenimiento estricto de libros de control horario o sistemas biométricos de registro de asistencia."
+                ],
+                impacto: "Medio",
+                url: "https://historico.tsj.gob.ve/decisiones/scs/agosto/357070-340-6826-2026-25-327.HTML"
+            },
+            {
+                num: "341",
+                exp: "2025-354 (ID: 357071)",
+                materia: "Salario",
+                materiaLabel: "Naturaleza Salarial de Beneficios",
+                instituto: "Carácter Salarial de Tarjetas Electrónicas (Cestaticket)",
+                criterio: "Depósitos variables en tarjetas de alimentación (TodoTicket/Cestaticket) vinculados a ventas CONSTITUYEN SALARIO.",
+                descriptor: "Salario Normal / Billeteras Electrónicas / Comisiones de Ventas.",
+                resumen: "Hito trascendental: La Sala establece que el uso de tarjetas de alimentación para pagar comisiones variables no elimina su carácter salarial ni su cómputo en prestaciones.",
+                fundamentos: [
+                    "Primacía de la realidad: el medio de pago no altera la naturaleza retributiva de una comisión.",
+                    "Variabilidad y vinculación con la productividad configuran salario normal conforme al criterio fijado desde la Sentencia N° 712/2024."
+                ],
+                implicaciones: [
+                    "Auditoría inmediata de nóminas de comisiones pagadas en tarjetas prepagadas y recalcular reservas de prestaciones sociales."
+                ],
+                impacto: "Muy Alto",
+                url: "https://historico.tsj.gob.ve/decisiones/scs/agosto/357071-341-6826-2026-25-354.HTML"
+            },
+            {
+                num: "342",
+                exp: "2025-400 (ID: 357072)",
+                materia: "Salario",
+                materiaLabel: "Terminación de Relación",
+                instituto: "Base Salarial de Indemnización por Despido (Art. 92 LOTTT)",
+                criterio: "La indemnización por despido injustificado se calcula con el salario integral devengado en el mes anterior con alícuotas.",
+                descriptor: "Indemnización Doble / Salario Integral.",
+                resumen: "Precisa el método de cálculo para la indemnización equivalente a las prestaciones sociales por despido no justificado.",
+                fundamentos: [
+                    "Comprende el salario normal más la alícuota de bono vacacional y utilidades.",
+                    "Incompatibilidad de acumulaciones dobles de indemnizaciones convencionales salvo pacto contrario."
+                ],
+                implicaciones: [
+                    "Asegurar la correcta integración salarial en los desgloses de indemnizaciones por retiro o despido."
+                ],
+                impacto: "Medio",
+                url: "https://historico.tsj.gob.ve/decisiones/scs/agosto/357072-342-6826-2026-25-400.HTML"
+            },
+            {
+                num: "343",
+                exp: "2026-177 (ID: 357068)",
+                materia: "Procesal",
+                materiaLabel: "Casación de Oficio",
+                instituto: "Incongruencia Negativa y Silencio de Pruebas (Art. 175 LOPT)",
+                criterio: "La Sala anula de oficio fallos que silenciaren pruebas decisivas o petitorios fundamentales sin necesidad de denuncia.",
+                descriptor: "Casación de Oficio / Orden Público Procesal / Debida Motivación.",
+                resumen: "Ejercicio de la facultad anulatoria de la Sala de Casación Social por vicios graves en la motivación del Tribunal Superior.",
+                fundamentos: [
+                    "Garantía del debido proceso y tutela efectiva (Art. 49 CRBV).",
+                    "El silencio de pruebas decisivas invalida de pleno derecho la sentencia de alzada."
+                ],
+                implicaciones: [
+                    "Invocación de la casación oficiosa en los informes orales ante omisiones del juez inferior."
+                ],
+                impacto: "Medio",
+                url: "https://historico.tsj.gob.ve/decisiones/scs/agosto/357068-343-6826-2026-26-177.HTML"
+            },
+            {
+                num: "344",
+                exp: "2024-539 (ID: 357073)",
+                materia: "Cautelar",
+                materiaLabel: "Ejecución de Sentencia",
+                instituto: "Inembargabilidad de Cuentas de Nómina y Medidas",
+                criterio: "Inembargabilidad absoluta de cuentas bancarias destinadas exclusivamente al pago de salarios de trabajadores activos.",
+                descriptor: "Medidas Cautelares Ejecutivas / Protección de Operaciones Patronales.",
+                resumen: "Se fijan los límites a las medidas ejecutivas laborales, protegiendo las cuentas operativas de nómina de las empresas demandadas.",
+                fundamentos: [
+                    "Protección del derecho constitucional al salario de los demás trabajadores de la empresa.",
+                    "Facultad de sustituir garantías mediante cauciones sin paralizar el giro comercial."
+                ],
+                implicaciones: [
+                    "Promover la desafectación inmediata de cuentas de nómina mediante certificaciones contables y bancarias."
+                ],
+                impacto: "Alto",
+                url: "https://historico.tsj.gob.ve/decisiones/scs/agosto/357073-344-6826-2026-24-539.HTML"
+            }
+        ];
+
+        function initApp() {
+            renderSentenceLinksGrid();
+            selectSentenceReader('327');
+            renderTable(sentencesData);
+            initCharts();
+        }
+
+        // MÓDULO INTERACTIVO DE ENLACES DE SENTENCIAS Y LECTURA ÍNTEGRA
+        function renderSentenceLinksGrid() {
+            var container = document.getElementById('sentence-links-grid');
+            if (!container) return;
+            container.innerHTML = '';
+
+            sentencesData.forEach(function(s) {
+                var btn = document.createElement('button');
+                var impactColor = s.impacto === 'Muy Alto' ? 'border-red-500/50 text-red-600 bg-red-50/50 hover:bg-red-100/80' : 
+                                 (s.impacto === 'Alto' ? 'border-amber-500/50 text-amber-700 bg-amber-50/50 hover:bg-amber-100/80' : 'border-slate-300 text-slate-700 bg-slate-50/50 hover:bg-slate-100');
+                
+                btn.className = 'p-2.5 rounded-lg border text-left transition-all hover:scale-105 shadow-sm hover:shadow-md flex flex-col justify-between group ' + impactColor;
+                btn.onclick = function() {
+                    selectSentenceReader(s.num);
+                };
+
+                btn.innerHTML = 
+                    '<div>' +
+                        '<div class="flex items-center justify-between">' +
+                            '<span class="font-bold text-xs text-slate-900 group-hover:text-amber-600">Sent. N° ' + s.num + '</span>' +
+                            '<span class="text-2xs font-mono font-semibold px-1 rounded bg-white border border-slate-200 text-slate-600">SCS</span>' +
+                        '</div>' +
+                        '<p class="text-2xs text-slate-500 line-clamp-1 mt-0.5 font-medium">' + s.instituto + '</p>' +
+                    '</div>' +
+                    '<div class="mt-2 pt-1 border-t border-slate-200/60 flex items-center justify-between text-2xs">' +
+                        '<span class="text-slate-400 font-mono">' + s.materia + '</span>' +
+                        '<span class="text-amber-600 font-bold group-hover:underline">Ficha →</span>' +
+                    '</div>';
+
+                container.appendChild(btn);
+            });
+        }
+
+        function selectSentenceReader(sentNum) {
+            var item = sentencesData.find(function(s) { return s.num === sentNum; });
+            if (!item) return;
+
+            document.getElementById('reader-sent-badge').innerText = 'Sentencia N° ' + item.num;
+            document.getElementById('reader-exp').innerText = 'Exp. ' + item.exp;
+            document.getElementById('reader-title').innerText = item.instituto;
+            document.getElementById('reader-descriptor').innerText = item.descriptor;
+            document.getElementById('reader-resumen').innerText = item.resumen;
+
+            var impUl = document.getElementById('reader-implicaciones');
+            impUl.innerHTML = '';
+            item.implicaciones.forEach(function(imp) {
+                var li = document.createElement('li');
+                li.innerText = imp;
+                impUl.appendChild(li);
+            });
+
+            var officialBtn = document.getElementById('reader-official-link');
+            officialBtn.href = item.url;
+
+            var modalBtn = document.getElementById('reader-modal-btn');
+            modalBtn.onclick = function() { openModal(item.num); };
+
+            // Resaltado visual interactivo
+            var readerBox = document.getElementById('sentence-reader-box');
+            readerBox.classList.add('ring-2', 'ring-amber-500');
+            setTimeout(function() {
+                readerBox.classList.remove('ring-2', 'ring-amber-500');
+            }, 600);
+        }
+
+        function renderTable(data) {
+            var tbody = document.getElementById('sentencesTableBody');
+            tbody.innerHTML = '';
+
+            if (data.length === 0) {
+                tbody.innerHTML = '<tr><td colspan="6" class="py-4 text-center text-slate-500">No se encontraron sentencias con los filtros aplicados.</td></tr>';
+                return;
+            }
+
+            data.forEach(function(item) {
+                var tr = document.createElement('tr');
+                tr.className = 'hover:bg-slate-50 transition-colors border-b border-slate-200';
+                
+                var impactBadge = '';
+                if (item.impacto === 'Muy Alto') {
+                    impactBadge = '<span class="inline-block px-1.5 py-0.5 text-2xs rounded bg-red-100 text-red-800 font-semibold">Impacto Muy Alto</span>';
+                } else if (item.impacto === 'Alto') {
+                    impactBadge = '<span class="inline-block px-1.5 py-0.5 text-2xs rounded bg-amber-100 text-amber-800 font-semibold">Impacto Alto</span>';
+                } else {
+                    impactBadge = '<span class="inline-block px-1.5 py-0.5 text-2xs rounded bg-slate-100 text-slate-700 font-semibold">Impacto Medio</span>';
+                }
+
+                tr.innerHTML = 
+                    '<td class="py-3 px-3 font-bold text-slate-900">' + item.num + '</td>' +
+                    '<td class="py-3 px-3 font-mono text-slate-600">' + item.exp + '</td>' +
+                    '<td class="py-3 px-3"><span class="font-semibold text-slate-800">' + item.materiaLabel + '</span><br>' + impactBadge + '</td>' +
+                    '<td class="py-3 px-3 font-medium text-slate-700">' + item.instituto + '</td>' +
+                    '<td class="py-3 px-3 text-slate-600 leading-snug">' + item.criterio + '</td>' +
+                    '<td class="py-3 px-3 text-center">' +
+                        '<div class="flex items-center justify-center gap-1.5">' +
+                            '<button onclick="openModal(\'' + item.num + '\')" class="bg-slate-800 hover:bg-slate-700 text-white text-2xs font-bold px-2 py-1 rounded shadow transition-all">' +
+                                'Ver Ficha' +
+                            '</button>' +
+                            '<a href="' + item.url + '" target="_blank" rel="noopener noreferrer" class="bg-amber-600 hover:bg-amber-500 text-white text-2xs font-bold px-2 py-1 rounded shadow transition-all flex items-center gap-0.5">' +
+                                '<span>🌐</span> TSJ' +
+                            '</a>' +
+                        '</div>' +
+                    '</td>';
+                tbody.appendChild(tr);
+            });
+        }
+
+        function filterTable() {
+            var search = document.getElementById('searchInput').value.toLowerCase();
+            var materia = document.getElementById('materiaFilter').value;
+
+            var filtered = sentencesData.filter(function(item) {
+                var matchesSearch = item.num.toLowerCase().indexOf(search) !== -1 ||
+                                    item.exp.toLowerCase().indexOf(search) !== -1 ||
+                                    item.instituto.toLowerCase().indexOf(search) !== -1 ||
+                                    item.criterio.toLowerCase().indexOf(search) !== -1 ||
+                                    item.materiaLabel.toLowerCase().indexOf(search) !== -1;
+                
+                var matchesMateria = true;
+                if (materia !== 'TODAS') {
+                    matchesMateria = item.materia === materia;
+                }
+
+                return matchesSearch && matchesMateria;
+            });
+
+            renderTable(filtered);
+        }
+
+        function openModal(sentNum) {
+            var item = sentencesData.find(function(s) { return s.num === sentNum; });
+            if (!item) return;
+
+            document.getElementById('modalSentenciaNum').innerText = 'Sentencia N° ' + item.num + ' | Exp. ' + item.exp;
+            document.getElementById('modalTitle').innerText = item.instituto;
+            document.getElementById('modalDescriptor').innerText = item.descriptor;
+            document.getElementById('modalResumen').innerText = item.resumen;
+
+            var fundUl = document.getElementById('modalFundamentos');
+            fundUl.innerHTML = '';
+            item.fundamentos.forEach(function(f) {
+                var li = document.createElement('li');
+                li.innerText = f;
+                fundUl.appendChild(li);
+            });
+
+            var impUl = document.getElementById('modalImplicaciones');
+            impUl.innerHTML = '';
+            item.implicaciones.forEach(function(i) {
+                var li = document.createElement('li');
+                li.innerText = i;
+                impUl.appendChild(li);
+            });
+
+            var modalOfficialBtn = document.getElementById('modalOfficialLink');
+            modalOfficialBtn.href = item.url;
+
+            document.getElementById('detailModal').classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('detailModal').classList.add('hidden');
+        }
+
+        function scrollToSection(id) {
+            var el = document.getElementById(id);
+            if (el) {
+                el.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        function initCharts() {
+            var materiaCounts = {};
+            sentencesData.forEach(function(s) {
+                materiaCounts[s.materiaLabel] = (materiaCounts[s.materiaLabel] || 0) + 1;
+            });
+
+            var ctx1 = document.getElementById('materiaChart').getContext('2d');
+            new Chart(ctx1, {
+                type: 'doughnut',
+                data: {
+                    labels: Object.keys(materiaCounts),
+                    datasets: [{
+                        data: Object.values(materiaCounts),
+                        backgroundColor: [
+                            '#d97706',
+                            '#059669',
+                            '#2563eb',
+                            '#475569',
+                            '#dc2626',
+                            '#7c3aed',
+                            '#0891b2'
+                        ]
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                            labels: {
+                                boxWidth: 12,
+                                font: { size: 10 }
+                            }
+                        }
+                    }
+                }
+            });
+
+            var impactCounts = { "Muy Alto": 0, "Alto": 0, "Medio": 0 };
+            sentencesData.forEach(function(s) {
+                impactCounts[s.impacto] = (impactCounts[s.impacto] || 0) + 1;
+            });
+
+            var ctx2 = document.getElementById('impactoChart').getContext('2d');
+            new Chart(ctx2, {
+                type: 'bar',
+                data: {
+                    labels: ['Muy Alto Riesgo', 'Alto Impacto', 'Impacto Medio'],
+                    datasets: [{
+                        label: 'Número de Sentencias',
+                        data: [impactCounts["Muy Alto"], impactCounts["Alto"], impactCounts["Medio"]],
+                        backgroundColor: ['#dc2626', '#d97706', '#64748b']
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            ticks: { stepSize: 1, font: { size: 10 } }
+                        },
+                        x: {
+                            ticks: { font: { size: 10 } }
+                        }
+                    }
+                }
+            });
+        }
+
+        window.onload = initApp;
+    </script>
+</body>
+</html>
